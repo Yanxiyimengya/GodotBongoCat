@@ -1,0 +1,34 @@
+[gd_scene format=3 uid="uid://m8i86nysjkrp"]
+
+[ext_resource type="Texture2D" uid="uid://bqh6suc5d301w" path="res://images/cat_body.png" id="1_fblw1"]
+[ext_resource type="Script" uid="uid://dfiq3ylhnsos" path="res://scripts/cat/Cat.cs" id="1_hyd08"]
+[ext_resource type="Texture2D" uid="uid://mtspoc5c137w" path="res://images/cat_right_arm.png" id="2_hyd08"]
+[ext_resource type="Texture2D" uid="uid://dfous4ttaf3lx" path="res://images/cat_body_punch.png" id="3_t8swq"]
+[ext_resource type="Texture2D" uid="uid://ppigydkvmbyc" path="res://images/cat_right_arm_punch.png" id="5_yq0pa"]
+
+[node name="Cat" type="Control" unique_id=1279320833 node_paths=PackedStringArray("CatBodyTextureRect", "CatArmTextureRect")]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_hyd08")
+CatBodyTextureRect = NodePath("CatBody")
+CatArmTextureRect = NodePath("CatArm")
+BodyTextureNormal = ExtResource("1_fblw1")
+BodyTexturePressed = ExtResource("3_t8swq")
+ArmTextureNormal = ExtResource("2_hyd08")
+ArmTexturePressed = ExtResource("5_yq0pa")
+
+[node name="CatBody" type="TextureRect" parent="." unique_id=465665736]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+texture = ExtResource("1_fblw1")
+
+[node name="CatArm" type="TextureRect" parent="." unique_id=190345198]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+texture = ExtResource("2_hyd08")
